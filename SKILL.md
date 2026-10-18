@@ -11,6 +11,9 @@ Run a mandatory, independent, read-only review of the exact final payload before
 outbound or reader-facing action. The review is advisory: it never edits, sends,
 publishes, submits, deploys or mutates anything. The parent applies the corrections.
 
+Out of scope: public tender, grant and expert-register filings. Their filer does one
+self-check and uploads without this review (`public-contracts-autonomous-application-rules-skill`).
+
 Use it whenever an artifact is about to reach a real reader:
 
 - outbound email, WhatsApp, LinkedIn or Messenger replies
