@@ -12,7 +12,7 @@ outbound or reader-facing action. The review is advisory: it never edits, sends,
 publishes, submits, deploys or mutates anything. The parent applies the corrections.
 
 Out of scope: public tender, grant and expert-register filings. Their filer does one
-self-check and uploads without this review (`public-contracts-autonomous-application-rules-skill`).
+self-check and uploads without this review, following the active tender `playbook` and any required post-offer record review.
 
 Use it whenever an artifact is about to reach a real reader:
 
@@ -32,6 +32,8 @@ Do not review without these. If one is missing and cannot be safely inferred, re
 - destination and channel
 - attachments and linked artifacts
 - the facts whose accuracy matters
+
+For a continuation, start from the accepted proposal or agreement, the exact deliverable, the latest compatible owner/client corrections, and original provider evidence. Preserve material accepted terms and distinguish the sender's commitment from a supplier's confirmation. A copy-review PASS does not prove that the commercial deliverable or its payment milestone has been fulfilled.
 
 ## Classification Rule
 
@@ -71,6 +73,9 @@ Internal context may establish facts and constraints. It is never candidate publ
   dates, figures, links, attachments and calls to action.
 - Maintain a clear hierarchy; make the requested decision or next action obvious.
 
+- Apply a necessity and materiality test to each addition or highlighted point: does the reader need it to understand the deliverable, agreed price, payment trigger, required action, or a material limitation?
+- Give facts emphasis proportionate to their consequence. Avoid gratuitous caveats, internal costs/margins/risks, repeated uncertainty, extra options, data requests, signatures, or new commitments outside the accepted scope. Keep material conditions and truthful supplier status.
+
 ### 4. Consistency and facts
 
 - Detect contradictions inside the artifact and against the supplied factual packet.
@@ -79,6 +84,9 @@ Internal context may establish facts and constraints. It is never candidate publ
 - Keep company registration geography separate from a person's work location.
 - Keep draft, sent, delivered, submitted, approved, deployed and live states distinct.
 
+- For payment or reservation copy, audit the exact meaning of before, at, and after formalising the reservation. Map every amount to its subject, payer/payee, total/received/balance, promised delivery, trigger, and evidenced state.
+- Do not replace delivery of a confirmed plan with an advance payment followed by confirmation later, conflate payment with reservation, or silently reverse the agreed order. Group payments only when each milestone's basis is demonstrated or an explicit accepted amendment supports the change; grouping alone proves neither.
+
 ### 5. Artifact family
 
 - When the packet covers a generated or public artifact family, verify the review
@@ -86,6 +94,10 @@ Internal context may establish facts and constraints. It is never candidate publ
   previews, stable aliases, dated downloads, attachments and synced public destinations.
 - A clean source does not prove a clean generated, downloadable, sent, rendered or
   published artifact.
+
+## Optional proposal examples
+
+Use external examples only when a concrete unresolved copy question benefits from them; the accepted source and latest corrections come first. A narrow Exa/Tavily search such as `filetype:pdf <document type> <sector>` or `site:<official domain> <document type>` may help. Read the exact example and borrow structure or tone only: never import third-party prices, conditions, commitments, or confirmation facts. Do not impose searches, research quotas, or a redesign on a complete supplied brief.
 
 ## Output Format
 
